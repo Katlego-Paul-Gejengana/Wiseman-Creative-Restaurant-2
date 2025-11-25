@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Visit Us — Wiseman Creative Restaurant</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Wiseman Creative Restaurant</h1>
+
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+      <nav>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html" class="active">Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container visit" style="padding: 60px 15px; max-width: 700px; text-align: center;">
+    <h2>Visit Us</h2>
+    <p>We look forward to welcoming you at our restaurant. Come enjoy great food, warm hospitality, and a vibrant atmosphere.</p>
+
+    <img src="resources/AboutRestaurant-Pic1.jpeg" alt="Restaurant front view" style="width: 100%; margin: 30px 0; border-radius: 12px; box-shadow: 0 6px 12px rgba(176, 78, 48, 0.15);" />
+
+    <address>
+      Wiseman Creative Restaurant<br />
+      123 Cape Town Street<br />
+      Cape Town, Western Cape, 8001<br />
+      South Africa<br />
+      <br />
+      Phone: +27 21 123 4567<br />
+      Email: contact@wisemancreative.co.za
+    </address>
+
+    <form id="contactForm" style="max-width: 600px; margin: 0 auto; text-align: left;">
+      <h3>Contact Us</h3>
+      <div style="margin-bottom: 15px;">
+        <label for="name">Name:</label><br />
+        <input type="text" id="name" name="name" required style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #ccc;" />
+      </div>
+      <div style="margin-bottom: 15px;">
+        <label for="email">Email:</label><br />
+        <input type="email" id="email" name="email" required style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #ccc;" />
+      </div>
+      <div style="margin-bottom: 15px;">
+        <label for="message">Message:</label><br />
+        <textarea id="message" name="message" rows="5" required style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #ccc;"></textarea>
+      </div>
+      <button type="submit" class="button">Send Message</button>
+      <p id="formMessage" style="margin-top: 15px;"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Wiseman Creative Restaurant. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
